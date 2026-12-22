@@ -27,8 +27,8 @@ from orbit_ai.models import (
     MessageRole,
     ModelCapability,
     ResponseFormat,
-    ToolChoice,
     TokenUsage,
+    ToolChoice,
 )
 from orbit_ai.protocols import ChatModel, ModelProvider, StreamingChatModel
 
