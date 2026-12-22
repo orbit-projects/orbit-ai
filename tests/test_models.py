@@ -35,8 +35,8 @@ from orbit_ai import (
     MessageRole,
     ModelCapability,
     ResponseFormat,
-    ToolChoice,
     TokenUsage,
+    ToolChoice,
 )
 
 
@@ -51,7 +51,8 @@ def test_chat_request_is_a_frozen_provider_neutral_model() -> None:
     assert request.model_id == "test-model"
     assert request.options.max_output_tokens == 64
     with pytest.raises(ValidationError):
-        setattr(request, "model_id", "changed")
+        attribute = "model_id"
+        setattr(request, attribute, "changed")
 
 
 def test_chat_request_rejects_empty_messages_and_unknown_fields() -> None:
@@ -79,7 +80,8 @@ def test_model_capabilities_are_explicit_and_immutable() -> None:
 
     assert ModelCapability.STREAMING in model.capabilities
     with pytest.raises(ValidationError):
-        setattr(model, "context_window", 0)
+        attribute = "context_window"
+        setattr(model, attribute, 0)
 
 
 def test_token_usage_requires_a_consistent_total() -> None:

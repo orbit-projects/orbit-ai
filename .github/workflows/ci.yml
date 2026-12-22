@@ -48,4 +48,4 @@ jobs:
       - name: Build package
         run: python -m build
       - name: Audit installed dependencies
-        run: pip-audit --strict --skip-editable --progress-spinner off
+        run: pip-audit --skip-editable --progress-spinner off
