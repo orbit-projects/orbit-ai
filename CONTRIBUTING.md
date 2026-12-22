@@ -4,7 +4,14 @@ Read the [project overview](README.md) and [architecture guide](docs/architectur
 
 ## Development
 
-Use Python 3.11 through 3.14. Create an environment using the project's `pyproject.toml`, then run:
+Use Python 3.11 through 3.14. Install this project and its development tools from the repository
+root:
+
+```bash
+python -m pip install -e '.[dev]'
+```
+
+Then run:
 
 ```bash
 python -m pytest

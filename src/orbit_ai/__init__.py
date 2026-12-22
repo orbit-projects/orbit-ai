@@ -13,4 +13,47 @@
 # limitations under the License.
 """Provider-neutral AI contracts and shared Pydantic types."""
 
+from orbit_ai.errors import AIError, AIErrorCode, AIErrorInfo
+from orbit_ai.models import (
+    AIMessage,
+    AIModel,
+    AIToolCall,
+    AIToolDefinition,
+    ChatRequest,
+    ChatResponse,
+    ChatStreamEvent,
+    FinishReason,
+    GenerationOptions,
+    MessageRole,
+    ModelCapability,
+    ResponseFormat,
+    ToolChoice,
+    TokenUsage,
+)
+from orbit_ai.protocols import ChatModel, ModelProvider, StreamingChatModel
+
 __version__ = "0.1.0a1"
+
+__all__ = [
+    "AIError",
+    "AIErrorCode",
+    "AIErrorInfo",
+    "AIMessage",
+    "AIModel",
+    "AIToolCall",
+    "AIToolDefinition",
+    "ChatModel",
+    "ChatRequest",
+    "ChatResponse",
+    "ChatStreamEvent",
+    "FinishReason",
+    "GenerationOptions",
+    "MessageRole",
+    "ModelCapability",
+    "ModelProvider",
+    "ResponseFormat",
+    "StreamingChatModel",
+    "ToolChoice",
+    "TokenUsage",
+    "__version__",
+]

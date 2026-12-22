@@ -8,15 +8,24 @@ Define model, request, response, tool, streaming, capability, configuration, and
 
 ## Architecture
 
-See [the architecture guide](docs/architecture.md) for ownership, contracts, security boundaries, and planned integration points. This package follows Orbit's plugin-first design: contracts stay provider-neutral, optional implementations remain replaceable, and provider credentials are never embedded in source or examples.
+See [the architecture guide](docs/architecture.md) for ownership, contracts, security boundaries, and integration points. The initial release implements immutable Pydantic models for chat requests, responses, tool calls, model capabilities, token usage, and streaming events, plus structural provider protocols and normalized errors. This package follows Orbit's plugin-first design: contracts stay provider-neutral, optional implementations remain replaceable, and provider credentials are never embedded in source or examples.
 
 ## Status
 
-This repository is in pre-alpha development. The README and architecture guide define the intended boundary; they do not claim that every listed capability is implemented. Release notes and tests identify the behavior that is available in each version.
+This repository is in pre-alpha development. Text chat, tool-call, JSON-mode, and streaming contracts are implemented. Multimodal content and agent execution are outside the current contract version. Release notes and tests identify the behavior available in each version.
 
-## Installation
+## Quick contract example
 
-The package is published independently and targets Python 3.11 through 3.14. Installation instructions will be finalized with the first published pre-release. Until then, use an editable checkout in a local Orbit workspace.
+```python
+from orbit_ai import AIMessage, ChatRequest, MessageRole
+
+request = ChatRequest(
+    model_id="provider-model-id",
+    messages=(AIMessage(role=MessageRole.USER, content="Summarize this report."),),
+)
+```
+
+The request is provider-neutral. Install a provider adapter separately, then pass the request to its `ChatModel`. The package targets Python 3.11 through 3.14 and Pydantic v2.
 
 ## Development
 
