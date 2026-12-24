@@ -6,6 +6,8 @@ All notable changes to `orbit-ai` are documented here.
 
 ### Added
 
+- Documented local workspace installation and clarified that model execution requires a separate
+  provider adapter.
 - Established the initial repository boundary and development policy.
 - Added strict Pydantic contracts for model descriptions, chat requests and responses, tool calls,
   normalized usage, streaming events, provider protocols, and safe error categories.
