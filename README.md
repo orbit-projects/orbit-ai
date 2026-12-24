@@ -29,7 +29,10 @@ The request is provider-neutral. Install a provider adapter separately, then pas
 
 ## Development
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md) before making changes. Use deterministic local tests by default. Provider calls, model downloads, paid APIs, and external services must remain opt-in.
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before making changes. The [development and release
+guide](docs/development.md) lists the local quality gates and contract compatibility requirements.
+Use deterministic local tests by default. Provider calls, model downloads, paid APIs, and external
+services must remain opt-in.
 
 ## Security and license
 

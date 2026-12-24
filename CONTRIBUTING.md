@@ -4,14 +4,15 @@ Read the [project overview](README.md) and [architecture guide](docs/architectur
 
 ## Development
 
-Use Python 3.11 through 3.14. Install this project and its development tools from the repository
-root:
+Follow the [development and release guide](docs/development.md) for supported Python versions,
+quality commands, contract-change expectations, and release evidence. Install this project and its
+development tools from the repository root:
 
 ```bash
 python -m pip install -e '.[dev]'
 ```
 
-Then run:
+The baseline checks are:
 
 ```bash
 python -m pytest
