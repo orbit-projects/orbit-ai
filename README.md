@@ -4,8 +4,7 @@ Provider-neutral AI contracts and shared Pydantic types.
 
 ## Install
 
-The package is not currently distributed. Installation instructions will be added when a supported
-distribution is available.
+Install this package from the package sources configured for your application.
 
 This package defines contracts only; install a provider adapter separately to make model requests.
 
