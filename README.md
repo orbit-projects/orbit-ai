@@ -4,12 +4,8 @@ Provider-neutral AI contracts and shared Pydantic types.
 
 ## Install
 
-The package is not currently published to PyPI. From the Orbit workspace root, install it in
-editable mode:
-
-```bash
-python -m pip install -e ./orbit-ai
-```
+The package is not currently distributed. Installation instructions will be added when a supported
+distribution is available.
 
 This package defines contracts only; install a provider adapter separately to make model requests.
 
