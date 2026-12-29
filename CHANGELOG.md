@@ -2,6 +2,10 @@
 
 All notable changes to `orbit-ai` are documented here.
 
+## Unreleased
+
+- Remove current package distribution-status wording from the install section.
+
 ## [0.1.0a1] - Unreleased
 
 ### Changed
